@@ -1,0 +1,107 @@
+{
+  "image": "C:\\Users\\kht08\\PycharmProjects\\PythonProject3\\MODIDIR\\model_driving_map.png",
+  "start": "dongbu",
+  "initial_heading": 180,
+  "destinations": {
+    "0": "dongbu",
+    "1": "suam",
+    "2": "gonguptap",
+    "3": "daldong",
+    "4": "hospital",
+    "5": "lotte"
+  },
+  "nodes": {
+    "dongbu": {
+      "name": "동부아파트",
+      "x": 1080,
+      "y": 790
+    },
+    "suam": {
+      "name": "수암시장",
+      "x": 780,
+      "y": 790
+    },
+    "gonguptap": {
+      "name": "공업탑",
+      "x": 250,
+      "y": 300
+    },
+    "daldong": {
+      "name": "달동현대아파트",
+      "x": 1080,
+      "y": 260
+    },
+    "hospital": {
+      "name": "굿모닝병원",
+      "x": 760,
+      "y": 300
+    },
+    "lotte": {
+      "name": "롯데마트",
+      "x": 480,
+      "y": 500
+    }
+  },
+  "roads": [
+    [
+      "dongbu",
+      "suam"
+    ],
+    [
+      "dongbu",
+      "gonguptap"
+    ],
+    [
+      "dongbu",
+      "daldong"
+    ],
+    [
+      "dongbu",
+      "hospital"
+    ],
+    [
+      "dongbu",
+      "lotte"
+    ],
+    [
+      "suam",
+      "gonguptap"
+    ],
+    [
+      "suam",
+      "daldong"
+    ],
+    [
+      "suam",
+      "hospital"
+    ],
+    [
+      "suam",
+      "lotte"
+    ],
+    [
+      "gonguptap",
+      "daldong"
+    ],
+    [
+      "gonguptap",
+      "hospital"
+    ],
+    [
+      "gonguptap",
+      "lotte"
+    ],
+    [
+      "daldong",
+      "hospital"
+    ],
+    [
+      "daldong",
+      "lotte"
+    ],
+    [
+      "hospital",
+      "lotte"
+    ]
+  ]
+}

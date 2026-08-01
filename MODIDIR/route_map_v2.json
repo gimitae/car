@@ -1,0 +1,28 @@
+{
+  "start": "dongbu",
+  "initial_heading": 0,
+  "destinations": {
+    "0": "dongbu",
+    "1": "suam",
+    "2": "gonguptap",
+    "3": "daldong",
+    "4": "hospital",
+    "5": "lotte"
+  },
+  "nodes": {
+    "dongbu": {"name": "동부아파트", "x": 50, "y": 50},
+    "suam": {"name": "수암시장", "x": 250, "y": 50},
+    "gonguptap": {"name": "공업탑", "x": 450, "y": 50},
+    "daldong": {"name": "달동현대아파트", "x": 50, "y": 250},
+    "hospital": {"name": "굿모닝병원", "x": 250, "y": 250},
+    "lotte": {"name": "롯데마트", "x": 450, "y": 250}
+  },
+  "roads": [
+    ["dongbu", "suam"],
+    ["suam", "gonguptap"],
+    ["dongbu", "daldong"],
+    ["daldong", "hospital"],
+    ["hospital", "lotte"],
+    ["hospital", "gonguptap"]
+  ]
+}

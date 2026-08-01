@@ -1,0 +1,4 @@
+﻿timestamp,repeat,pattern,start_first,stop_first,turn_speed,turn_seconds,start_first_setter_ms,start_second_setter_ms,start_total_ms,stop_first_setter_ms,stop_second_setter_ms,stop_total_ms,measured_angle_deg
+2026-08-02T00:47:08,1,시작 L→R / 정지 L→R,L,L,55,0.8,12.818,15.318,28.136,16.869,14.783,31.652,-135.0
+2026-08-02T00:47:50,1,시작 R→L / 정지 R→L,R,R,55,0.8,11.388,15.664,27.051,15.876,15.849,31.726,135.0
+2026-08-02T00:48:47,1,시작 L→R / 정지 R→L,L,R,55,0.8,24.386,15.701,40.087,15.378,14.113,29.491,-335.0
